@@ -1,0 +1,766 @@
+
+<!DOCTYPE html>
+<html lang="bn">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="theme-color" content="#7c3aed">
+<meta name="description" content="NextGen Computer & Digital Studio, Dhanbari, Tangail. Online applications, printing, digital and government services.">
+
+<title>NextGen Computer & Digital Studio</title>
+
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Baloo+Da+2:wght@700;800&family=Hind+Siliguri:wght@400;600;700&display=swap" rel="stylesheet">
+
+<style>
+:root {
+  --primary:#7c3aed;
+  --secondary:#c084fc;
+  --bg:#f5f0ff;
+  --surface:#ffffff;
+  --text:#26143f;
+  --heading:#6d28d9;
+  --hero-text:#ffffff;
+  --accent:#fef08a;
+  --contact-bg:#3b0764;
+  --contact-text:#ffffff;
+  --border:#a78bfa;
+}
+
+* {
+  box-sizing:border-box;
+  margin:0;
+  padding:0;
+}
+
+html {
+  scroll-behavior:smooth;
+}
+
+body {
+  font-family:"Hind Siliguri",sans-serif;
+  font-size:17px;
+  line-height:1.7;
+  background:var(--bg);
+  color:var(--text);
+  transition:background 1.2s ease,color 1.2s ease;
+}
+
+.wrap {
+  width:100%;
+  max-width:1100px;
+  margin:auto;
+  padding:0 20px;
+}
+
+/* HEADER */
+
+.hero {
+  background:var(--primary);
+  color:var(--hero-text);
+  text-align:center;
+  padding:20px 0 45px;
+  border-bottom:7px solid var(--secondary);
+  box-shadow:0 5px 30px var(--primary);
+  transition:all 1.2s ease;
+}
+
+nav {
+  display:flex;
+  justify-content:space-between;
+  align-items:center;
+  gap:10px;
+}
+
+.mark {
+  display:grid;
+  place-items:center;
+  width:48px;
+  height:48px;
+  border-radius:12px;
+  background:#fff;
+  color:var(--primary);
+  font-size:22px;
+  font-weight:800;
+}
+
+nav a {
+  color:var(--hero-text);
+  text-decoration:none;
+  margin-left:15px;
+  font-weight:700;
+}
+
+.english {
+  margin-top:35px;
+  font-size:clamp(17px,4vw,27px);
+  font-weight:800;
+}
+
+h1 {
+  font-family:"Baloo Da 2",sans-serif;
+  font-size:clamp(27px,6vw,46px);
+  line-height:1.4;
+  margin:10px 0 18px;
+  color:var(--hero-text);
+  text-shadow:0 0 15px var(--secondary);
+}
+
+.owner {
+  display:inline-block;
+  padding:5px 22px;
+  border-radius:50px;
+  background:#fff;
+  color:#24143b;
+  font-weight:700;
+  box-shadow:0 0 15px var(--secondary);
+}
+
+.slogan {
+  color:var(--accent);
+  font-size:23px;
+  font-weight:700;
+  margin:15px 0 20px;
+}
+
+/* BUTTONS */
+
+.actions {
+  display:flex;
+  justify-content:center;
+  flex-wrap:wrap;
+  gap:14px;
+  margin-top:20px;
+}
+
+.button {
+  display:inline-block;
+  padding:11px 25px;
+  background:#fff;
+  color:#26143f;
+  border:2px solid var(--secondary);
+  border-radius:9px;
+  text-decoration:none;
+  font-weight:700;
+  box-shadow:0 0 14px var(--secondary);
+  transition:all .3s ease;
+}
+
+.button:hover {
+  transform:translateY(-4px);
+  box-shadow:0 0 25px var(--secondary);
+}
+
+.whatsapp {
+  background:#fff200;
+  color:#172000;
+}
+
+/* SERVICES */
+
+main {
+  padding:40px 0 50px;
+}
+
+h2 {
+  color:var(--heading);
+  text-align:center;
+  font-family:"Baloo Da 2",sans-serif;
+  font-size:32px;
+  margin-bottom:25px;
+  text-shadow:0 0 10px var(--secondary);
+  transition:all 1.2s ease;
+}
+
+.section-intro {
+  text-align:center;
+  margin:-15px 0 25px;
+  color:var(--text);
+}
+
+.groups {
+  display:grid;
+  grid-template-columns:repeat(auto-fit,minmax(270px,1fr));
+  gap:20px;
+}
+
+article {
+  padding:22px;
+  background:var(--surface);
+  color:var(--text);
+  border:1px solid var(--border);
+  border-top:5px solid var(--primary);
+  border-radius:12px;
+  box-shadow:0 0 14px var(--primary);
+  transition:all 1.2s ease;
+}
+
+article:hover {
+  transform:translateY(-5px);
+  box-shadow:0 0 25px var(--secondary);
+}
+
+h3 {
+  color:var(--heading);
+  font-family:"Baloo Da 2",sans-serif;
+  font-size:22px;
+  margin-bottom:12px;
+}
+
+ul {
+  list-style:none;
+}
+
+li {
+  padding:4px 0;
+  color:var(--text);
+  border-bottom:1px dashed var(--border);
+}
+
+li:last-child {
+  border-bottom:none;
+}
+
+li::before {
+  content:"✓ ";
+  color:var(--primary);
+  font-weight:800;
+}
+
+.more {
+  text-align:center;
+  font-size:20px;
+  font-weight:700;
+  color:var(--heading);
+  margin-top:25px;
+}
+
+.service-note {
+  margin:25px auto 0;
+  padding:15px 20px;
+  max-width:850px;
+  background:var(--surface);
+  border-left:5px solid var(--primary);
+  border-radius:8px;
+  color:var(--text);
+  text-align:center;
+}
+
+/* CONTACT */
+
+.contact {
+  background:var(--contact-bg);
+  color:var(--contact-text);
+  text-align:center;
+  padding:35px 0 45px;
+  box-shadow:0 0 25px var(--primary);
+  transition:all 1.2s ease;
+}
+
+.contact h2 {
+  color:var(--contact-text);
+}
+
+.address {
+  color:var(--accent);
+  font-size:20px;
+  font-weight:700;
+  margin:15px 0;
+}
+
+.contact a:not(.button) {
+  color:var(--contact-text);
+  overflow-wrap:anywhere;
+}
+
+/* FOOTER */
+
+footer {
+  text-align:center;
+  padding:20px;
+  background:var(--surface);
+  color:var(--text);
+  border-top:3px solid var(--primary);
+  transition:all 1.2s ease;
+}
+
+/* MOBILE */
+
+@media(max-width:600px) {
+  .wrap {
+    padding:0 15px;
+  }
+
+  nav a {
+    margin-left:8px;
+    font-size:14px;
+  }
+
+  .groups {
+    grid-template-columns:1fr;
+  }
+
+  .slogan {
+    font-size:20px;
+  }
+
+  h2 {
+    font-size:28px;
+  }
+
+  article {
+    padding:18px;
+  }
+}
+
+@media(prefers-reduced-motion:reduce) {
+  *,*::before,*::after {
+    scroll-behavior:auto !important;
+    transition-duration:.01ms !important;
+  }
+}
+</style>
+</head>
+
+<body>
+
+<!-- HEADER -->
+
+<header class="hero">
+<div class="wrap">
+
+<nav>
+  <span class="mark">NG</span>
+  <div>
+    <a href="#services">সেবাসমূহ</a>
+    <a href="#contact">যোগাযোগ</a>
+  </div>
+</nav>
+
+<p class="english">NEXTGEN COMPUTER & DIGITAL STUDIO</p>
+
+<h1>নেক্সটজেন কম্পিউটার এন্ড ডিজিটাল স্টুডিও</h1>
+
+<div class="owner">প্রোঃ মোঃ আহসান হাবিব</div>
+
+<p class="slogan">বিশ্বাস গড়ি সেবা দিয়ে…</p>
+
+<div class="actions">
+  <a class="button" href="tel:+8801577562928">📞 কল করুন</a>
+  <a class="button whatsapp"
+     href="https://wa.me/8801577562928"
+     target="_blank" rel="noopener">WhatsApp</a>
+</div>
+
+</div>
+</header>
+
+<!-- SERVICES -->
+
+<main class="wrap" id="services">
+
+<h2>আমাদের সেবাসমূহ</h2>
+
+<p class="section-intro">
+আপনার সকল ডিজিটাল, অনলাইন আবেদন ও কম্পিউটার সংক্রান্ত সেবায় আমরা আছি আপনার পাশে।
+</p>
+
+<div class="groups">
+
+<!-- STUDIO -->
+
+<article>
+<h3>📸 স্টুডিও ও প্রিন্টিং</h3>
+<ul>
+<li>ডিজিটাল কালার ছবি প্রিন্ট</li>
+<li>পাসপোর্ট সাইজ ছবি</li>
+<li>ভিসা সাইজ ছবি</li>
+<li>ছবি এডিটিং ও ব্যাকগ্রাউন্ড পরিবর্তন</li>
+<li>ছবি রিটাচ ও HD করা</li>
+<li>ফটোকপি (সাদা-কালো ও কালার)</li>
+<li>প্রিন্ট (সাদা-কালো ও কালার)</li>
+<li>বাংলা ও ইংরেজি কম্পোজ</li>
+<li>অনলাইন ডকুমেন্ট প্রিন্ট</li>
+<li>স্ক্যান ও PDF তৈরি</li>
+<li>PDF Merge ও Split</li>
+<li>PDF থেকে Word / Image</li>
+<li>লেমিনেটিং</li>
+<li>বায়োডাটা ও CV তৈরি</li>
+<li>ভিজিটিং কার্ড ডিজাইন</li>
+<li>ব্যানার ও পোস্টার ডিজাইন</li>
+<li>লিফলেট ও ফেস্টুন ডিজাইন</li>
+<li>দাওয়াত ও শুভেচ্ছা কার্ড</li>
+<li>প্রশ্নপত্র ও নোটিশ টাইপিং</li>
+</ul>
+</article>
+
+<!-- APPLICATION AND CORRECTION -->
+
+<article>
+<h3>📝 আবেদন ও সংশোধন</h3>
+<ul>
+<li>সরকারি চাকরির আবেদন</li>
+<li>বেসরকারি চাকরির আবেদন</li>
+<li>BCS ও সরকারি নিয়োগ আবেদন</li>
+<li>প্রাথমিক শিক্ষক নিয়োগ আবেদন</li>
+<li>NTRCA ও শিক্ষক নিবন্ধন আবেদন</li>
+<li>স্কুল, কলেজ ও মাদ্রাসায় ভর্তি আবেদন</li>
+<li>বিশ্ববিদ্যালয় ভর্তি আবেদন</li>
+<li>নার্সিং ও মেডিকেল ভর্তি আবেদন</li>
+<li>বিভিন্ন পরীক্ষার রেজিস্ট্রেশন</li>
+<li>জন্ম নিবন্ধন আবেদন ও সংশোধন</li>
+<li>মৃত্যু নিবন্ধন সংক্রান্ত আবেদন</li>
+<li>জাতীয় পরিচয়পত্র (NID) আবেদন</li>
+<li>NID তথ্য সংশোধন ও পুনঃইস্যু</li>
+<li>ভোটার তথ্য সংশোধন</li>
+<li>ই-পাসপোর্ট আবেদন ও নবায়ন</li>
+<li>পাসপোর্ট তথ্য সংশোধন সংক্রান্ত সহায়তা</li>
+<li>ড্রাইভিং লাইসেন্স আবেদন</li>
+<li>লার্নার লাইসেন্স আবেদন</li>
+<li>ড্রাইভিং লাইসেন্স নবায়ন</li>
+<li>পুলিশ ক্লিয়ারেন্স আবেদন</li>
+<li>অনলাইন জিডি আবেদন</li>
+<li>ট্রেড লাইসেন্স আবেদন ও নবায়ন</li>
+<li>নাগরিক সনদের আবেদন</li>
+<li>চারিত্রিক সনদের আবেদন</li>
+<li>ওয়ারিশ সনদের আবেদন</li>
+<li>পারিবারিক সনদের আবেদন</li>
+<li>বিভিন্ন প্রত্যয়নপত্রের আবেদন</li>
+</ul>
+</article>
+
+<!-- ONLINE SERVICES -->
+
+<article>
+<h3>💻 অনলাইন ও ডিজিটাল সেবা</h3>
+<ul>
+<li>অনলাইন ফরম পূরণ</li>
+<li>ই-মেইল তৈরি ও ব্যবহার</li>
+<li>অনলাইন অ্যাকাউন্ট খোলা</li>
+<li>অনলাইন আবেদন জমা</li>
+<li>আবেদনের কপি ডাউনলোড</li>
+<li>আবেদনের পেমেন্ট সংক্রান্ত সহায়তা</li>
+<li>অনলাইন ফি জমার চালান</li>
+<li>আবেদনের স্ট্যাটাস চেক</li>
+<li>অনলাইন অ্যাপয়েন্টমেন্ট বুকিং</li>
+<li>অনলাইন পরীক্ষার ফলাফল</li>
+<li>পরীক্ষার প্রবেশপত্র ডাউনলোড</li>
+<li>বোর্ড পরীক্ষার রেজাল্ট</li>
+<li>সার্টিফিকেট ও মার্কশিট সংক্রান্ত অনলাইন কাজ</li>
+<li>অনলাইন জন্ম নিবন্ধন যাচাই</li>
+<li>NID তথ্য যাচাই সংক্রান্ত সহায়তা</li>
+<li>সরকারি ওয়েবসাইট থেকে তথ্য সংগ্রহ</li>
+<li>অনলাইন আবেদন ট্র্যাকিং</li>
+<li>PDF ও ছবি কনভার্ট</li>
+<li>ডকুমেন্ট ফরম্যাটিং</li>
+<li>ফাইল আপলোড ও ডাউনলোড</li>
+<li>অনলাইন টিকিট বুকিং</li>
+<li>ট্রেনের টিকিট বুকিং</li>
+<li>বাসের টিকিট বুকিং</li>
+<li>বিমানের টিকিট বুকিং</li>
+<li>ইউটিলিটি বিল পরিশোধে সহায়তা</li>
+<li>বিদ্যুৎ বিল সংক্রান্ত অনলাইন সেবা</li>
+<li>ইন্টারনেট ও অন্যান্য অনলাইন সেবা</li>
+</ul>
+</article>
+
+<!-- LAND SERVICES -->
+
+<article>
+<h3>🏡 ভূমি ও জমিজমা সংক্রান্ত সেবা</h3>
+<ul>
+<li>অনলাইনে জমির খতিয়ান অনুসন্ধান</li>
+<li>ই-পর্চা আবেদন</li>
+<li>সার্টিফাইড খতিয়ানের আবেদন</li>
+<li>মৌজা ম্যাপ অনুসন্ধান ও আবেদন</li>
+<li>নামজারি / মিউটেশন আবেদন</li>
+<li>নামজারি আবেদনের অবস্থা যাচাই</li>
+<li>ভূমি উন্নয়ন কর পরিশোধ</li>
+<li>ভূমি উন্নয়ন করের দাখিলা ডাউনলোড</li>
+<li>জমির তথ্য অনুসন্ধান</li>
+<li>খতিয়ান ও দাগ নম্বর সংক্রান্ত সহায়তা</li>
+<li>ভূমি সংক্রান্ত অনলাইন ফি জমা</li>
+<li>জমির মালিকানা সংক্রান্ত তথ্য অনুসন্ধান</li>
+<li>ভূমি অফিসের অনলাইন আবেদন</li>
+<li>ভূমি সংক্রান্ত বিভিন্ন ফরম পূরণ</li>
+</ul>
+</article>
+
+<!-- EDUCATION AND JOB -->
+
+<article>
+<h3>🎓 শিক্ষা ও চাকরি সংক্রান্ত সেবা</h3>
+<ul>
+<li>প্রাথমিক ও মাধ্যমিক ভর্তি আবেদন</li>
+<li>একাদশ শ্রেণিতে ভর্তি আবেদন</li>
+<li>কলেজ ও বিশ্ববিদ্যালয় ভর্তি</li>
+<li>কারিগরি ও মাদ্রাসা ভর্তি আবেদন</li>
+<li>স্কলারশিপ আবেদন</li>
+<li>উপবৃত্তির আবেদন</li>
+<li>শিক্ষা বোর্ডের বিভিন্ন আবেদন</li>
+<li>পরীক্ষার রেজিস্ট্রেশন</li>
+<li>পরীক্ষার প্রবেশপত্র ডাউনলোড</li>
+<li>পরীক্ষার ফলাফল সংগ্রহ</li>
+<li>বোর্ড চ্যালেঞ্জ আবেদন</li>
+<li>সার্টিফিকেট সংশোধন সংক্রান্ত আবেদন</li>
+<li>সার্টিফিকেট উত্তোলন সংক্রান্ত সহায়তা</li>
+<li>চাকরির আবেদন ফরম পূরণ</li>
+<li>চাকরির প্রবেশপত্র ডাউনলোড</li>
+<li>চাকরির পরীক্ষার ফলাফল</li>
+<li>অনলাইন CV ও Resume তৈরি</li>
+<li>চাকরির অভিজ্ঞতা ও আবেদনপত্র টাইপিং</li>
+</ul>
+</article>
+
+<!-- GOVERNMENT BENEFITS -->
+
+<article>
+<h3>🏛️ সরকারি ভাতা ও সামাজিক সেবা</h3>
+<ul>
+<li>বয়স্ক ভাতা আবেদন</li>
+<li>বিধবা ও স্বামী নিগৃহীতা ভাতা আবেদন</li>
+<li>প্রতিবন্ধী ভাতা আবেদন</li>
+<li>প্রতিবন্ধী পরিচয়পত্র সংক্রান্ত সহায়তা</li>
+<li>প্রতিবন্ধী শিক্ষার্থীদের উপবৃত্তি আবেদন</li>
+<li>মাতৃত্বকালীন ভাতা সংক্রান্ত আবেদন</li>
+<li>মা ও শিশু সহায়তা কর্মসূচির আবেদন</li>
+<li>ভিজিডি কর্মসূচির আবেদন</li>
+<li>ভিজিএফ সংক্রান্ত তথ্য ও সহায়তা</li>
+<li>কৃষি প্রণোদনা আবেদন</li>
+<li>কৃষক কার্ড সংক্রান্ত সহায়তা</li>
+<li>সামাজিক নিরাপত্তা কর্মসূচির আবেদন</li>
+<li>মুক্তিযোদ্ধা ভাতা সংক্রান্ত অনলাইন সহায়তা</li>
+<li>সরকারি অনুদান ও সহায়তার আবেদন</li>
+<li>বিভিন্ন সরকারি প্রকল্পের আবেদন</li>
+</ul>
+</article>
+
+<!-- TAX SERVICES -->
+
+<article>
+<h3>💰 ট্যাক্স ও আর্থিক অনলাইন সেবা</h3>
+<ul>
+<li>ই-টিন (e-TIN) রেজিস্ট্রেশন</li>
+<li>ই-টিন সার্টিফিকেট ডাউনলোড</li>
+<li>ই-টিন তথ্য সংশোধন সংক্রান্ত সহায়তা</li>
+<li>অনলাইন আয়কর রিটার্ন (e-Return)</li>
+<li>আয়কর রিটার্ন জমার প্রমাণপত্র</li>
+<li>আয়কর সংক্রান্ত অনলাইন ফরম পূরণ</li>
+<li>BIN / VAT সংক্রান্ত অনলাইন আবেদন</li>
+<li>ব্যবসায়িক তথ্য আপডেট সংক্রান্ত সহায়তা</li>
+<li>অনলাইন চালান তৈরি ও জমা</li>
+<li>সরকারি ফি ও কর পরিশোধে সহায়তা</li>
+</ul>
+</article>
+
+<!-- POLICE AND OTHER -->
+
+<article>
+<h3>🚔 পুলিশ ও অন্যান্য সরকারি সেবা</h3>
+<ul>
+<li>অনলাইন পুলিশ ক্লিয়ারেন্স</li>
+<li>অনলাইন জিডি আবেদন</li>
+<li>পুলিশ সংক্রান্ত অনলাইন ফরম</li>
+<li>পাসপোর্ট পুলিশ ভেরিফিকেশন সংক্রান্ত তথ্য</li>
+<li>ফায়ার সার্ভিস সংক্রান্ত অনলাইন আবেদন</li>
+<li>সরকারি দপ্তরের আবেদনপত্র টাইপিং</li>
+<li>উপজেলা পরিষদ সংক্রান্ত অনলাইন আবেদন</li>
+<li>ইউনিয়ন পরিষদ সংক্রান্ত অনলাইন আবেদন</li>
+<li>সরকারি তথ্য ও ফরম ডাউনলোড</li>
+<li>বিভিন্ন দপ্তরের নোটিশ সংগ্রহ</li>
+<li>অনলাইন অভিযোগ ও আবেদন জমা</li>
+<li>অন্যান্য সরকারি ডিজিটাল সেবা</li>
+</ul>
+</article>
+
+</div>
+
+<p class="more">
+আরও রয়েছে বিভিন্ন ধরনের কম্পিউটার, অনলাইন ও ডিজিটাল সেবার সুবিধা।
+</p>
+
+<div class="service-note">
+<strong>বিশেষ দ্রষ্টব্য:</strong>
+সরকারি সেবার আবেদন ও সংশোধন সংশ্লিষ্ট সরকারি ওয়েবসাইটের নিয়ম,
+যোগ্যতা ও অনুমোদনের ওপর নির্ভরশীল। সরকারি ফি ও আমাদের সার্ভিস চার্জ
+প্রযোজ্য ক্ষেত্রে আলাদা।
+</div>
+
+</main>
+
+<!-- CONTACT -->
+
+<section class="contact" id="contact">
+<div class="wrap">
+
+<h2>যোগাযোগ</h2>
+
+<p class="address">
+মধুপুর রোড, উপজেলা গেইটের পূর্ব পার্শ্বে,
+ধনবাড়ী, টাঙ্গাইল।
+</p>
+
+<p>
+মোবাইল:
+<a href="tel:+8801577562928">01577-562928</a>
+<br>
+ই-মেইল:
+<a href="mailto:nextgenc2018@gmail.com">
+nextgenc2018@gmail.com
+</a>
+</p>
+
+<div class="actions">
+<a class="button" href="tel:+8801577562928">📞 কল করুন</a>
+
+<a class="button whatsapp"
+href="https://wa.me/8801577562928"
+target="_blank" rel="noopener">
+WhatsApp
+</a>
+</div>
+
+</div>
+</section>
+
+<!-- FOOTER -->
+
+<footer>
+© 2026 NextGen Computer & Digital Studio
+<br>
+All Rights Reserved.
+</footer>
+
+<!-- AUTO NEON COLOR SYSTEM -->
+
+<script>
+
+const themes = [
+
+{
+name:"Neon Purple",
+primary:"#7c3aed",
+secondary:"#c084fc",
+bg:"#f5f0ff",
+surface:"#ffffff",
+text:"#26143f",
+heading:"#6d28d9",
+heroText:"#ffffff",
+accent:"#fef08a",
+contact:"#3b0764"
+},
+
+{
+name:"Neon Blue",
+primary:"#075985",
+secondary:"#38bdf8",
+bg:"#eaf7ff",
+surface:"#ffffff",
+text:"#102b45",
+heading:"#075985",
+heroText:"#ffffff",
+accent:"#fff7a8",
+contact:"#082f49"
+},
+
+{
+name:"Neon Pink",
+primary:"#9d174d",
+secondary:"#fb7185",
+bg:"#fff0f6",
+surface:"#ffffff",
+text:"#50152f",
+heading:"#9d174d",
+heroText:"#ffffff",
+accent:"#fff3a6",
+contact:"#831843"
+},
+
+{
+name:"Neon Green",
+primary:"#166534",
+secondary:"#4ade80",
+bg:"#effcf2",
+surface:"#ffffff",
+text:"#153b25",
+heading:"#166534",
+heroText:"#ffffff",
+accent:"#fef08a",
+contact:"#14532d"
+},
+
+{
+name:"Neon Orange",
+primary:"#9a3412",
+secondary:"#fb923c",
+bg:"#fff7ed",
+surface:"#ffffff",
+text:"#431d0b",
+heading:"#9a3412",
+heroText:"#ffffff",
+accent:"#fff3a6",
+contact:"#7c2d12"
+},
+
+{
+name:"Neon Cyan",
+primary:"#155e75",
+secondary:"#22d3ee",
+bg:"#ecfeff",
+surface:"#ffffff",
+text:"#164e63",
+heading:"#155e75",
+heroText:"#ffffff",
+accent:"#fef08a",
+contact:"#164e63"
+},
+
+{
+name:"Neon Red",
+primary:"#991b1b",
+secondary:"#fb7185",
+bg:"#fff1f2",
+surface:"#ffffff",
+text:"#450a0a",
+heading:"#991b1b",
+heroText:"#ffffff",
+accent:"#fff3a6",
+contact:"#7f1d1d"
+}
+
+];
+
+let currentTheme = 0;
+
+function changeTheme() {
+
+  const theme = themes[currentTheme];
+  const root = document.documentElement;
+
+  root.style.setProperty("--primary",theme.primary);
+  root.style.setProperty("--secondary",theme.secondary);
+  root.style.setProperty("--bg",theme.bg);
+  root.style.setProperty("--surface",theme.surface);
+  root.style.setProperty("--text",theme.text);
+  root.style.setProperty("--heading",theme.heading);
+  root.style.setProperty("--hero-text",theme.heroText);
+  root.style.setProperty("--accent",theme.accent);
+  root.style.setProperty("--contact-bg",theme.contact);
+  root.style.setProperty("--contact-text","#ffffff");
+  root.style.setProperty("--border",theme.secondary);
+
+  document.querySelector('meta[name="theme-color"]')
+    .setAttribute("content",theme.primary);
+
+  currentTheme = (currentTheme + 1) % themes.length;
+
+}
+
+changeTheme();
+
+setInterval(changeTheme,3000);
+
+</script>
+
+</body>
+</html>
